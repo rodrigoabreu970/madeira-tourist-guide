@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descobre locais e percursos na Madeira e planeia a tua viagem à ilha.">
+  <title>Tourist Guide Madeira</title>
+  <link rel="icon" href="assets/favicon.svg?v=mtg30" type="image/svg+xml">
+  <meta name="theme-color" content="#17644d">
+  <link rel="stylesheet" href="styles.css?v=mtg29-manual-photos">
+  <script src="assets/translations.js?v=mtg13-license1" defer></script>
+  <script src="assets/catalogue-translations.js?v=mtg21-explore2" defer></script>
+  <script src="assets/catalogue-expansion.js?v=mtg21-explore" defer></script>
+  <script src="assets/trails.js?v=mtg13-review3" defer></script>
+  <script src="assets/trail-translations.js?v=mtg13-review3" defer></script>
+  <script src="assets/catalogue-model.js?v=mtg13-review3" defer></script>
+  <script src="catalog.js?v=mtg13-review3" defer></script>
+  <script src="itinerary.js?v=mtg13-review3" defer></script>
+  <script src="assets/manual-itinerary.js?v=mtg13-review3" defer></script>
+  <script src="assets/manual-ui.js?v=mtg29-manual-photos" defer></script>
+  <script src="assets/place-gallery.js?v=mtg21-explore2" defer></script>
+  <script src="assets/hero-gallery.js?v=mtg26-hero1" defer></script>
+  <script src="assets/explore.js?v=mtg13-review3" defer></script>
+  <script src="app.js?v=mtg13-review3" defer></script>
+</head>
+<body id="inicio">
+  <a href="#planeador" class="skip-link" data-i18n>Ir para o planeador</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="Tourist Guide Madeira, início">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span><strong>Madeira</strong><small>TOURIST GUIDE</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#explorar" class="nav-link" data-i18n>Explorar</a>
+        <a href="#planeador" class="nav-link" data-i18n>Planear</a>
+        <a href="#planeador" id="header-view-trip" class="nav-link nav-trip" hidden><span data-i18n>Roteiro</span><span id="header-trip-count" class="trip-count"></span></a>
+      </nav>
+      <div class="header-actions">
+        <label class="language-field">
+          <span class="sr-only" id="language-label" data-i18n>Idioma</span>
+          <span class="language-current" id="language-current" aria-hidden="true">🇵🇹</span>
+          <select id="language">
+            <option value="pt-PT" lang="pt-PT">🇵🇹 Português</option>
+            <option value="en-GB" lang="en-GB">🇬🇧 English</option>
+            <option value="de" lang="de">🇩🇪 Deutsch</option>
+            <option value="fr" lang="fr">🇫🇷 Français</option>
+            <option value="pl" lang="pl">🇵🇱 Polski</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-background" aria-hidden="true">
+        <img src="assets/photos/hero-sao-lourenco-colin-watts.jpg" srcset="assets/photos/hero-sao-lourenco-colin-watts-mobile.jpg 960w, assets/photos/hero-sao-lourenco-colin-watts.jpg 2400w" sizes="(max-width: 700px) calc(100vw - 24px), (max-width: 1480px) calc(100vw - 40px), 1440px" width="2400" height="1600" alt="" class="is-current" fetchpriority="high" decoding="async">
+        <img alt="" decoding="async">
+      </div>
+      <div class="wrap hero-content">
+        <p class="eyebrow" data-i18n>ILHA DA MADEIRA</p>
+        <h1 id="page-title" data-i18n>A Madeira ao teu ritmo</h1>
+        <p class="hero-intro" data-i18n>Escolhe o que queres fazer e monta um roteiro para os teus dias na ilha.</p>
+        <div class="hero-actions">
+          <a href="#planeador" class="primary" data-i18n>Planear a minha viagem</a>
+          <a href="#explorar" class="secondary" data-i18n>Explorar a Madeira</a>
+        </div>
+      </div>
+      <div class="wrap hero-footer">
+        <button type="button" class="hero-pause" hidden aria-label="Pausar fotografias" aria-pressed="false"></button>
+        <div class="image-credit">
+          <span class="hero-credit is-current">Ponta de São Lourenço · <a href="https://unsplash.com/@colinwatts" target="_blank" rel="noopener">Colin Watts</a> / <a href="https://unsplash.com/photos/a-view-of-the-ocean-from-the-top-of-a-mountain-2fWZ9jsoIe0" target="_blank" rel="noopener">Unsplash</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap explore" id="explorar" aria-labelledby="explore-title" tabindex="-1">
+      <p class="eyebrow" data-i18n>DESCOBRIR A ILHA</p>
+      <h2 id="explore-title" data-i18n>Explorar a Madeira</h2>
+      <p class="intro" data-i18n>Escolhe locais por zona ou tipo de visita e adiciona-os ao teu roteiro.</p>
+      <div class="explore-toolbar">
+        <label><span data-i18n>Zona</span>
+          <select id="explore-region">
+            <option value="all" data-i18n>Todas as zonas</option>
+            <option value="north" data-i18n>Norte</option>
+            <option value="west" data-i18n>Oeste</option>
+            <option value="east" data-i18n>Este</option>
+            <option value="south" data-i18n>Sul</option>
+          </select>
+        </label>
+        <label><span data-i18n>Tipo de visita</span>
+          <select id="explore-category">
+            <option value="all" data-i18n>Todos os tipos</option>
+            <option value="natureza" data-i18n>Natureza</option>
+            <option value="cultura" data-i18n>Cultura</option>
+            <option value="mar" data-i18n>Mar e praias</option>
+            <option value="levadas" data-i18n>Levadas e trilhos</option>
+            <option value="gastronomia" data-i18n>Gastronomia</option>
+          </select>
+        </label>
+        <button type="button" class="secondary" data-reset-explore data-i18n>Limpar filtros</button>
+      </div>
+      <p id="explore-count" class="helper" role="status"></p>
+      <div class="explore-selection" id="explore-selection" hidden>
+        <strong id="explore-selection-count"></strong>
+        <a href="#planeador" id="explore-view-trip" class="primary" data-i18n>Ver o meu roteiro</a>
+      </div>
+      <p id="explore-status" class="helper" role="status"></p>
+      <div id="explore-empty" class="panel" hidden>
+        <p data-i18n>Nenhum local corresponde a estes filtros.</p>
+        <button type="button" class="secondary" data-reset-explore data-i18n>Limpar filtros</button>
+      </div>
+      <ul class="explore-grid" id="featured-places"></ul>
+    </section>
+
+    <div class="wrap content" id="planeador" tabindex="-1">
+      <fieldset class="planner-modes">
+        <legend data-i18n>Como queres planear?</legend>
+        <div class="segments">
+          <label><input type="radio" name="planner-mode" value="suggested" checked><span class="mode-card"><strong data-i18n>Sugerir um roteiro</strong><small data-i18n>Recebe sugestões para os teus dias na ilha.</small></span></label>
+          <label><input type="radio" name="planner-mode" value="manual"><span class="mode-card"><strong data-i18n>Criar o meu roteiro</strong><small data-i18n>Escolhe os locais e organiza os teus dias.</small></span></label>
+        </div>
+      </fieldset>
+      <section class="planner" id="form-view" aria-labelledby="form-title">
+        <div class="panel">
+          <h2 id="form-title" tabindex="-1" data-i18n>Planeia a tua viagem</h2>
+          <p class="intro" data-i18n>Conta-nos como vais explorar a ilha.</p>
+
+          <form id="trip-form" autocomplete="off">
+            <fieldset class="form-section">
+              <legend data-i18n>Quando vais?</legend>
+              <div class="segments">
+                <label><input type="radio" name="mode" value="duration" checked><span data-i18n>Número de dias</span></label>
+                <label><input type="radio" name="mode" value="dates"><span data-i18n>Datas da viagem</span></label>
+              </div>
+              <div class="field-grid">
+                <label class="field" id="duration-field"><span data-i18n>Dias</span>
+                  <input id="days" name="days" type="number" min="1" max="7" value="4" required aria-describedby="duration-help">
+                </label>
+                <label class="field"><span data-i18n>Pessoas</span>
+                  <input id="people" name="people" type="number" min="1" max="30" value="2" required>
+                </label>
+              </div>
+              <div class="field-grid" id="date-fields" hidden>
+                <label class="field"><span data-i18n>Primeiro dia</span>
+                  <input id="start" name="start" type="date" disabled>
+                </label>
+                <label class="field"><span data-i18n>Último dia</span>
+                  <input id="end" name="end" type="date" disabled>
+                </label>
+              </div>
+              <p class="helper" id="duration-help" data-i18n>A demonstração aceita viagens de 1 a 7 dias.</p>
+            </fieldset>
+
+            <fieldset class="form-section" id="interests-field">
+              <legend data-i18n>O que queres fazer?</legend>
+              <p class="helper interest-help" data-i18n>Escolhe os teus interesses.</p>
+              <div class="chips">
+                <label><input type="checkbox" name="interest" value="natureza"><span data-i18n>Natureza</span></label>
+                <label><input type="checkbox" name="interest" value="cultura"><span data-i18n>Cultura</span></label>
+                <label><input type="checkbox" name="interest" value="gastronomia"><span data-i18n>Gastronomia</span></label>
+                <label><input type="checkbox" name="interest" value="mar"><span data-i18n>Mar e praias</span></label>
+                <label><input type="checkbox" name="interest" value="levadas"><span data-i18n>Levadas e trilhos</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend data-i18n>Como te vais deslocar?</legend>
+              <div class="segments three">
+                <label><input type="radio" name="car" value="none" checked><span data-i18n>Sem carro</span></label>
+                <label><input type="radio" name="car" value="own"><span data-i18n>Já tenho carro</span></label>
+                <label><input type="radio" name="car" value="rent"><span data-i18n>Vou alugar</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend data-i18n>Já tens alojamento?</legend>
+              <div class="segments">
+                <label><input type="radio" name="lodging" value="yes" checked><span data-i18n>Sim</span></label>
+                <label><input type="radio" name="lodging" value="no"><span data-i18n>Ainda não</span></label>
+              </div>
+              <label class="field zone" id="zone-field"><span data-i18n>Zona do alojamento</span>
+                <select name="zone" id="zone" required>
+                  <option value="funchal">Funchal</option>
+                  <option value="camara">Câmara de Lobos</option>
+                  <option value="machico">Machico</option>
+                  <option value="other" data-i18n>Outra zona</option>
+                </select>
+              </label>
+              <label class="field zone" id="other-zone-field" hidden><span data-i18n>Qual é a zona?</span>
+                <input id="other-zone" name="otherZone" type="text" maxlength="60" disabled>
+              </label>
+              <p class="helper" id="lodging-hint" hidden data-i18n>O roteiro usa o Funchal como ponto de partida quando ainda não tens alojamento.</p>
+            </fieldset>
+
+            <p id="form-error" class="error" role="alert" hidden></p>
+            <button type="submit" class="primary"><span id="submit-label">Sugerir um roteiro</span></button>
+          </form>
+        </div>
+
+        <aside class="panel example" aria-labelledby="example-title">
+          <h2 id="example-title" data-i18n>Experimenta um roteiro</h2>
+          <p data-i18n>Quatro dias para duas pessoas, com alojamento no Funchal e sem carro.</p>
+          <ul>
+            <li data-i18n>Passeios a pé e de transportes públicos</li>
+            <li data-i18n>Sugestões diferentes para cada dia</li>
+            <li data-i18n>Uma alternativa para a chuva</li>
+          </ul>
+          <button id="example-button" type="button" class="secondary" data-i18n>Usar este exemplo</button>
+        </aside>
+      </section>
+
+      <section id="manual-view" hidden aria-labelledby="manual-title">
+        <div class="result-top">
+          <h2 id="manual-title" tabindex="-1" data-i18n>O meu roteiro</h2>
+          <div class="route-actions">
+            <a href="#form-title" class="secondary" data-i18n>Editar viagem</a>
+            <a href="#explorar" class="primary" data-i18n>Adicionar locais</a>
+          </div>
+        </div>
+        <p class="intro" data-i18n>Escolhe os locais e organiza as visitas por dia. Atualiza a viagem no formulário para alterar datas ou transporte.</p>
+        <details class="panel manual-picker">
+          <summary data-i18n>Procurar e adicionar locais</summary>
+          <div class="manual-catalog">
+            <label class="field"><span data-i18n>Procurar locais</span><input type="search" id="manual-search"></label>
+            <label class="field"><span data-i18n>Adicionar ao dia</span><select id="manual-add-day"></select></label>
+            <ul id="manual-options" class="manual-options"></ul>
+          </div>
+        </details>
+        <p id="manual-status" class="helper" role="status" aria-live="polite"></p>
+        <div id="manual-empty" class="panel empty-state" hidden>
+          <h3 data-i18n>Ainda não escolheste locais.</h3>
+          <p data-i18n>Explora a ilha e adiciona os teus favoritos ao roteiro.</p>
+          <a href="#explorar" class="primary" data-i18n>Explorar a Madeira</a>
+        </div>
+        <div id="manual-days" class="manual-days"></div>
+      </section>
+
+      <section id="result-view" hidden aria-labelledby="result-title">
+        <div class="result-top">
+          <div>
+            <p class="label" data-i18n>ROTEIRO DE DEMONSTRAÇÃO</p>
+            <h2 id="result-title" tabindex="-1" data-i18n>O teu roteiro</h2>
+            <p id="date-summary"></p>
+          </div>
+          <div class="route-actions">
+            <button id="edit-button" class="secondary" type="button" data-i18n>Editar viagem</button>
+            <a href="#explorar" class="secondary" data-i18n>Explorar a Madeira</a>
+          </div>
+        </div>
+        <ul class="summary" id="summary"></ul>
+        <p class="notice" id="travel-note"></p>
+        <ol class="days" id="itinerary"></ol>
+        <aside class="rain" aria-labelledby="rain-title">
+          <div class="rain-mark" aria-hidden="true">☂</div>
+          <div>
+            <h3 id="rain-title" data-i18n>Alternativa para chuva</h3>
+            <label class="field rain-day" id="rain-day-field"><span data-i18n>Dia a substituir</span>
+              <select id="rain-day"></select>
+            </label>
+            <div id="rain-plan" aria-live="polite"></div>
+          </div>
+        </aside>
+        <p class="result-note" data-i18n>Confirma horários dos transportes e dos espaços nas fontes indicadas antes de sair.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><span>Tourist Guide Madeira</span><span data-i18n>Planeador de demonstração</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+# Fotografias do guia
+
+**Critério de qualidade reforçado pelo Luís em 19/11/2026.** Nas próximas seleções, privilegiar nitidez, composição e resolução original suficiente para o espaço ocupado, incluindo ecrãs de maior densidade. Confirmar o local e a reutilização permitida. Comparar os recortes em computador e telemóvel e preparar tamanhos adequados para carregar depressa, sem ampliar originais pequenos para simular qualidade.
+
+## Fundo inicial automático · seleção nova em 19/11/2026
+
+A pedido do Luís, o fundo usa cinco fotografias novas, exclusivas desta apresentação, sem repetir as fotografias dos cartões nem o antigo fundo do Funchal. As páginas originais identificam os locais na ilha da Madeira e apresentam utilização gratuita ao abrigo da [licença Unsplash](https://unsplash.com/license), consultada em 19/11/2026. Os ficheiros foram inspecionados antes de entrar na apresentação. Não são imagens em direto.
+
+| Ficheiro principal | Local e enquadramento | Autor | Página original |
+|---|---|---|---|
+| `hero-sao-lourenco-colin-watts.jpg` | Ponta de São Lourenço ao nascer do sol · 2400 × 1600 | [Colin Watts](https://unsplash.com/@colinwatts) | [2fWZ9jsoIe0](https://unsplash.com/photos/a-view-of-the-ocean-from-the-top-of-a-mountain-2fWZ9jsoIe0) |
+| `hero-fanal-hans.jpg` | Vista aérea da floresta do Fanal com nevoeiro · 2250 × 3000 | [Hans](https://unsplash.com/@hansphoto) | [Ke1haOmqjdM](https://unsplash.com/photos/an-aerial-view-of-a-foggy-field-with-trees-Ke1haOmqjdM) |
+| `hero-seixal-maciej-marko.jpg` | Vista aérea do Seixal, falésias e mar · 2400 × 3000 | [Maciej Marko](https://unsplash.com/@maciaasty_) | [7GvfDTYf5RA](https://unsplash.com/photos/a-coastal-village-nestled-between-mountains-and-ocean-7GvfDTYf5RA) |
+| `hero-arieiro-colin-watts.jpg` | Montanhas e rastos de estrelas no Pico do Arieiro, em longa exposição · 2400 × 1600 | [Colin Watts](https://unsplash.com/@colinwatts) | [BsnjRtNUWfQ](https://unsplash.com/photos/a-star-trail-is-seen-in-the-sky-above-mountains-BsnjRtNUWfQ) |
+| `hero-janela-colin-watts.jpg` | Ilhéus da Ribeira da Janela e rastos de estrelas, em longa exposição · 2400 × 1600 | [Colin Watts](https://unsplash.com/@colinwatts) | [9gcQav0Nqzg](https://unsplash.com/photos/a-long-exposure-of-a-star-trail-over-the-ocean-9gcQav0Nqzg) |
+
+Os JPEG principais foram obtidos do CDN oficial do Unsplash com largura pedida de 2400 px, `fit=max`, qualidade 88 e sem recorte no ficheiro. O Fanal foi entregue pelo CDN com 2250 × 3000. Cada fotografia tem uma versão `-mobile.jpg`, com largura pedida de 960 px e qualidade 85, escolhida pelo navegador através de `srcset` e `sizes`. O recorte de apresentação usa `object-fit: cover`, com o ponto de enquadramento definido para cada paisagem. Não houve ampliação ou criação artificial de elementos.
+
+Como sinal complementar de popularidade, os resultados de pesquisa consultados em 19/11/2026 devolveram aproximadamente 1,65 milhões de visualizações para São Lourenço, 1,01 milhões para o Fanal, 900 mil para o Arieiro, 8,1 mil para o Seixal e 52 mil para a Ribeira da Janela. Estes contadores podem refletir versões indexadas. A seleção também considerou qualidade, variedade e recorte para o fundo.
+
+A apresentação começa em São Lourenço e troca de fotografia a cada 15 segundos, com mistura de dois segundos. Autor e ligação à fotografia acompanham a imagem. Os cinco créditos reservam o espaço da legenda mais longa para evitar deslocações durante a troca. São usados dois elementos de imagem e a fotografia seguinte é preparada antecipadamente. Se falhar, conserva-se a atual e a seguinte tentativa ignora o ficheiro que falhou.
+
+Um controlo discreto permite pausar e retomar. A rotação fica suspensa quando o início está fora do ecrã, quando a página está inativa ou enquanto se interage com os créditos. A preferência do sistema por movimento reduzido mantém uma fotografia estática. Mudar o idioma preserva a fotografia atual e a pausa escolhida.
+
+## Fotografias acrescentadas a Explorar na MTG-21
+
+Local, licença e enquadramento verificados em **18/11/2026**, nas páginas originais e por inspeção das imagens. As seis fotografias são ficheiros locais, com autor, fonte, licença e indicação de recorte junto da imagem. São ilustrações do local, não imagens em direto nem confirmação do estado atual dos serviços.
+
+| Ficheiro | Local representado | Autor | Fonte e licença |
+|---|---|---|---|
+| `porto-moniz-bex-walton.jpg` | Piscinas e rocha vulcânica do complexo do Porto Moniz · 08/05/2023 | [Bex Walton](https://www.flickr.com/photos/bexwalton/) | [Fotografia original](https://commons.wikimedia.org/wiki/File:Beautiful_natural_swimming_pools_at_Porto_Moniz_(52893162830).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `ponta-delgada-justinramahlo.jpg` | Vista da localidade de Ponta Delgada, São Vicente, Madeira · 12/05/2005 | [Justinramahlo](https://en.wikipedia.org/wiki/User:Justinramahlo) | [Fotografia e declaração de domínio público pelo autor](https://commons.wikimedia.org/wiki/File:Ponta_Delgada,_S%C3%A3o_Vicente,_Madeira_Island.jpg#Licensing) |
+| `santana-simo-rasanen.jpg` | Casas de colmo no Núcleo de Casas Típicas de Santana · 17/05/2023 | [Simo Räsänen](https://commons.wikimedia.org/wiki/User:Ximonic) | [Fotografia original](https://commons.wikimedia.org/wiki/File:Casas_de_Santana_traditional_houses_in_Santana,_Madeira,_2023_May.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `museu-etnografico-paulo-sp.jpg` | Exposição de uma mercearia tradicional no Museu Etnográfico da Madeira · 14/01/2023 | [Paulo SP/ Wikimedia](https://commons.wikimedia.org/wiki/User:DarwIn) | [Fotografia original](https://commons.wikimedia.org/wiki/File:Museu_Etnogr%C3%A1fico_da_Madeira,_Ribeira_Brava,_Madeira_-_2023-01-14_-_DSC00101.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `ponta-sol-herbert-wie.jpg` | Praia da Ponta do Sol e frente marítima da vila · 06/05/2025 | [Herbert wie](https://meta.wikimedia.org/wiki/Special:CentralAuth/Herbert%20wie) | [Fotografia original](https://commons.wikimedia.org/wiki/File:0_Panorama_view_Ponta_do_Sol_Madeira.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `jardim-mar-michael-gaylard.jpg` | Passeio marítimo do Jardim do Mar · 22/06/2010 | [Michael Gaylard](https://www.flickr.com/photos/16564965@N04/) | [Fotografia original](https://commons.wikimedia.org/wiki/File:Madeira_Jardim_do_Mar_(54241063585).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+Exportações JPEG, qualidade 78, até 1600 px de largura, sem alteração das cores ou elementos. O Jardim do Mar mantém os 1067 px de largura do original, sem ampliação. O recorte de apresentação usa o mesmo formato dos cartões existentes. As cópias e recortes mantêm a licença indicada para cada fotografia; os ficheiros de Santana, do Museu Etnográfico e da Ponta do Sol mantêm CC BY-SA 4.0. A declaração de domínio público de Ponta Delgada é a do autor original; não foi substituída por uma licença CC0.
+
+**Praia das Palmeiras · MTG-07 · 30/11/2026:** `palmeiras-vitor-oliveira.jpg` mostra o pontão, as palmeiras e os edifícios da frente de mar de Santa Cruz, fotografados a 29/08/2021 por [Vitor Oliveira](https://www.flickr.com/people/21446942@N00). [Fotografia original](https://commons.wikimedia.org/wiki/File:Santa_Cruz_-_Portugal_(51936035140).jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). O local foi confirmado pelas coordenadas da fotografia (32.684184, −16.793310), dentro da área da praia no OpenStreetMap, e pela comparação visual com o pontão e as palmeiras da zona balnear. Original com 2048 × 1365 px; cópia local de 1600 × 1067 px, reduzida a partir da miniatura de 1920 px da Commons (JPEG qualidade 82), sem alteração de cores ou elementos. A assinatura do autor no canto inferior direito foi mantida. Foram consideradas e deixadas para uma galeria futura (MTG-28) a vista da praia de calhau com banhistas e a vista ao longo da praia, do mesmo autor e licença. Continuam rejeitadas as fotografias da praia homónima no Brasil.
+
+## Seleção anterior
+
+Seleção, identificação dos locais e licenças revistas em **18/11/2026**. A seleção pode usar diferentes fontes: escolher pela qualidade da fotografia e pela correspondência com o local e o texto. Confirmar a identificação na página original, inspecionar a fotografia e verificar a licença de reutilização. Um resultado de pesquisa, por si só, não confirma o local nem a licença. As imagens estão descarregadas para o projeto e não requerem API, conta ou serviço pago.
+
+O site mostra junto de cada imagem ligações ao autor e à página da fotografia. Quando a licença pede atribuição e identificação de alterações, apresenta também a ligação à licença e a indicação de recorte.
+
+| Ficheiro local | Local e utilização | Autor | Fotografia original |
+|---|---|---|---|
+| `funchal-mick-kirchman.jpg` | Baía do Funchal · fundo da página inicial | [Mick Kirchman](https://unsplash.com/@mickkirch) | [Ver no Unsplash](https://unsplash.com/photos/a-view-of-a-city-and-a-body-of-water-E3tEkDXQ-Q8) |
+| `monte-jardim-camaradelobos.jpg` | Vegetação, caminhos e pontes no jardim do Monte Palace · cartão do Monte | [CamaraDeLobos](https://commons.wikimedia.org/wiki/User:CamaraDeLobos) | [Ver na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monte_Palace_Tropical_Garden_08_2026.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `monte-lago-muffinn.jpg` | Lago e cascata do Monte Palace · segunda fotografia do mesmo jardim | [muffinn](https://www.flickr.com/people/26445715@N00) | [Ver na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Madeira_-_Monte_Palace_(33365132521).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `camara-piotr-musiol.jpg` | Baía de Câmara de Lobos · cartão do local | [Piotr Musioł](https://unsplash.com/@szamanm) | [Ver no Unsplash](https://unsplash.com/photos/green-and-yellow-boat-on-body-of-water-during-daytime-EIYYMqFHatE) |
+| `camara-porto-asurnipal.jpg` | Barcos e casario junto à baía de Câmara de Lobos · segunda fotografia do local | [Asurnipal](https://commons.wikimedia.org/wiki/User:Asurnipal) | [Ver na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Madeira-Camara_de_Lobos-harbour-02ASD.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `balcoes-sofia-vila-flor.jpg` | Miradouro dos Balcões · cartão do percurso | [Sofia Vila Flor](https://unsplash.com/@sofiavilaflor) | [Ver no Unsplash](https://unsplash.com/photos/a-view-of-the-mountains-and-valleys-from-the-top-of-a-hill-3PtSy7_WGqY) |
+| `balcoes-vale-ximonic.jpg` | Vale e montanhas vistos dos Balcões · segunda fotografia do mesmo miradouro | [Ximonic (Simo Räsänen)](https://commons.wikimedia.org/wiki/User:Ximonic) | [Ver na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nogueira_valley_view_from_Balc%C3%B5es,_S%C3%A3o_Roque_do_Faial,_Santana,_Madeira,_2023_May.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+As três fotografias do Unsplash usam a [licença Unsplash](https://unsplash.com/license). A fotografia do jardim usa CC BY 4.0, foi tirada em 11/08/2026 e publicada pelo autor como trabalho próprio, com descrição do jardim e coordenadas na página original. Original com 8160 × 4592 px; cópia local reduzida a 1600 × 900 px, JPEG qualidade 85, sem alteração de cores ou elementos. O enquadramento horizontal mostra o jardim, em correspondência com a visita descrita no cartão. O [site oficial](https://montepalace.com/visita/) confirma que a visita é aos jardins e que o interior do palácio não está disponível.
+
+Outras exportações JPEG: fundo com 1800 px de largura e Câmara de Lobos e Balcões com 960 px, qualidade 80. A apresentação recorta as fotografias ao espaço disponível; o fundo tem uma sobreposição translúcida para facilitar a leitura. Os JPEG mantêm o fundo original. Os cartões carregam as imagens à medida que se aproximam da área visível.
+
+Revisão do Monte: a fotografia anterior, `monte-denis.jpg`, está identificada pelo autor como Palácio Monte Palace Madeira, mas privilegia a fachada e representa menos bem o texto sobre os jardins. Foi substituída no cartão e preservada no projeto, sem utilização atual: [fonte de Denis](https://unsplash.com/photos/a-large-white-building-with-green-shutters-and-palm-trees-T2YhUoIKH0g), [perfil](https://unsplash.com/@denis96), licença Unsplash.
+
+O ficheiro anterior `../funchal.jpg` foi preservado. Esta primeira amostra cobre o fundo e os três cartões em destaque; as restantes fotografias e fichas da MTG-07 continuam por preparar.
+
+## Galerias dos locais
+
+As três novas fotografias foram verificadas em **18/11/2026**, descarregadas das páginas originais e inspecionadas antes de entrar no catálogo. Os originais têm 4752 × 3168 px (Monte), 4624 × 3468 px (Câmara de Lobos) e 5250 × 3055 px (Balcões). As cópias locais têm 1600 px de largura, JPEG qualidade 80; mantêm cores e elementos, com redução de tamanho e recorte de apresentação. As cópias e os recortes de Câmara de Lobos e Balcões mantêm a licença CC BY-SA 4.0. O recorte do lago do Monte mantém CC BY 2.0. Cada fotografia conserva a sua própria licença, sem alterar a licença do código do projeto.
+
+Cada cartão junta a fotografia inicial (`photo`) às fotografias adicionais do mesmo local (`gallery`). `assets/place-gallery.js` gere uma transição suave a cada seis segundos, só quando a galeria está visível e a página está ativa. Há botões anterior, seguinte e pausa, utilizáveis com teclado. O movimento pára enquanto o rato ou o foco estiverem na galeria; a pausa escolhida pelo visitante mantém-se até retomar e ao mudar de idioma. A preferência do sistema para reduzir movimento inicia as galerias em pausa e elimina a animação da transição. Autor, fonte e licença acompanham a fotografia visível. Uma imagem que falhe não substitui a imagem carregada.
+
+Revisão visual de 18/11/2026: as setas e a pausa aparecem em círculos translúcidos com desfocagem sobre a fotografia, com áreas de toque de 44 × 44 px e foco visível por teclado. O contador também fica sobre a imagem; foi retirada a barra de controlos abaixo da fotografia. A mistura entre fotografias dura 1,1 segundos e mantém a imagem anterior opaca por baixo da seguinte, evitando que o fundo apareça durante a transição. A altura dos cartões permanece estável e os créditos continuam fora da imagem, legíveis e clicáveis.
